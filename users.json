@@ -1,0 +1,19 @@
+{
+  "users": {
+    "6726423168": {
+      "apiKey": "77bba556666507c8e20d39b9b50dd416",
+      "codeType": "a"
+    },
+    "7506136165": {
+      "apiKey": "819cb66f15463feca049165f5b6798b4",
+      "codeType": "b"
+    },
+    "8681830548": {
+      "codeType": "b",
+      "apiKey": "88f153d4cbfb321f8b0690357330ac4b"
+    }
+  },
+  "settings": {
+    "validGroupId": -1003656706728
+  }
+}
